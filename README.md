@@ -30,7 +30,7 @@ Bengaluru, IN | AI Explorer & Student Developer | Full-Stack Builder<br>
 ## Projects I built after learning new stuff:
 ###### _(Learned a lot while building these projects)_ ######
 
-**[TatvaX-AI-Prototype](https://github.com/pingakshgaur/TatvaX-AI-PROTOTYPE)** - _**Intermediate Level**_ <br>
+**[TatvaX-AI-Prototype](https://github.com/pingakshgaur/TatvaX-AI)** - _**Intermediate Level**_ <br>
 Prototype for a Revolutionary AI Educational Chatbot made to help the Young Minds study without any Lanugage Barrier & the Hurdles of Translations in a Positive and Easy Environment.
 <br>🔗 [`Demo Video`](https://youtu.be/hqo_TAZh0ls) | `Multilingual NLP learning assistant` | `Python`, `NLTK`, `SUMY`, `CSS`, `HTML`, `JS`
 <br><br>
