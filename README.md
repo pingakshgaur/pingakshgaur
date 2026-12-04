@@ -30,9 +30,11 @@ Bengaluru, IN | AI Explorer & Student Developer | Full-Stack Builder<br>
 ## Projects I built after learning new stuff:
 ###### _(Learned a lot while building these projects)_ ######
 
-**[TatvaX-AI-Prototype](https://github.com/pingakshgaur/TatvaX-AI)** - _**Intermediate Level**_ <br>
-Prototype for a Revolutionary AI Educational Chatbot made to help the Young Minds study without any Lanugage Barrier & the Hurdles of Translations in a Positive and Easy Environment.
-<br>🔗 [`Demo Video`](https://youtu.be/hqo_TAZh0ls) | `Multilingual NLP learning assistant` | `Python`, `NLTK`, `SUMY`, `CSS`, `HTML`, `JS`
+**[TatvaX-Platform](https://github.com/pingakshgaur/TatvaX-Platform)** - _**Advanced Level**_ <br>
+TatvaX is an offline-resilient, multilingual AI learning platform that helps students learn from their school's study notes in 16 Indian languages (via text, voice, or photos) while giving teachers and principals AI tools for lesson planning, assessments, and progress tracking.
+`Python`, `Flask`, `React`, `SQLite`, `AI APIs`, `Automated Testing`
+<br>
+### 🔗 [Preview Link](https://tatvax.vercel.app)
 <br><br>
 **[Desktop-Assistant-SCAI](https://github.com/pingakshgaur/Desktop-Assistant-SCAI)** - _**Beginner Level**_ <br>
 Voice activated chat-bot that performs a set of steps _(like Opening sites, Playing Music, Making Calls, Searching Information online and much more... * )_ on the User's Command. Helps automating your Desktop's Background tasks.
