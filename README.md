@@ -1,61 +1,76 @@
-## Hey Curious mind! I am [Pingaksh Gaur!](https://www.linkedin.com/in/pingakshgaur) #
+<div align="center">
+  <a href="https://pingakshgaur.vercel.app" target="_blank" rel="noopener noreferrer">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+      <img alt="Pingaksh Gaur — Think Sharp. Build Bold. Leave a Mark." src="./assets/hero-dark.svg" width="100%" />
+    </picture>
+  </a>
+</div>
 
-**Bachelor's Computer Applications, Specialization in Data Science**<br>
-_Class of 2028_, [Presidency University](https://presidencyuniversity.in/)
+<p align="center">
+  <a href="https://pingakshgaur.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-pingakshgaur.vercel.app-38bdf8?style=for-the-badge&labelColor=0b0c10" alt="Portfolio" /></a>
+  <a href="https://pingakshgaur.vercel.app/resume"><img src="https://img.shields.io/badge/RESUME-VIEW%20CV-fafafa?style=for-the-badge&labelColor=131318" alt="Resume" /></a>
+  <a href="https://linkedin.com/in/PingakshGaur"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0b0c10" alt="LinkedIn" /></a>
+  <a href="mailto:pingakshgaur@gmail.com"><img src="https://img.shields.io/badge/EMAIL-pingakshgaur%40gmail.com-34d399?style=for-the-badge&labelColor=0b0c10" alt="Email" /></a>
+</p>
 
-Bengaluru, IN | AI Explorer & Student Developer | Full-Stack Builder<br>
+<br />
 
-> Learning to code by breaking things and building them better.
->
-> Started with Python in 8th grade, making Flappy Bird clones. Now building complex AI-powered projects.
-> The projects evolved from simple games to tools that solve actual problems.
->
-> I build what I learn—NLP-powered tutors, desktop automation, experimental projects that push what I know.
-> Always learning. Always building. Always reaching for the next challenge.
+<table>
+  <tr>
+    <td width="33.3%" valign="top">
+      <sub><code>01 · WHO AM I</code></sub><br /><br />
+      Data Science undergraduate at <strong>Presidency University, Bengaluru</strong> (BCA '28), building across AI/ML engineering, AI architecture, software development, and product thinking.
+    </td>
+    <td width="33.3%" valign="top">
+      <sub><code>02 · WHAT I BUILD</code></sub><br /><br />
+      Combining full-stack fundamentals (<strong>Python, React, FastAPI, Flask</strong>) with high-velocity AI-assisted engineering and agentic automation to turn messy problems into fast, usable software.
+    </td>
+    <td width="33.3%" valign="top">
+      <sub><code>03 · WHERE I AIM</code></sub><br /><br />
+      Bridging deep technical systems with sharp product intuition—shipping intelligent tools that feel effortless to use and stay reliable under the hood.
+    </td>
+  </tr>
+</table>
 
-<!---
-- [![Portfolio](https://img.shields.io/badge/-Portfolio-FF7043?style=flat-square&logo=briefcase&logoColor=white)](#) _(Coming Soon!)_
---->
+<br />
 
----
-## Skill:
-*Languages:* ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![CSS](https://img.shields.io/badge/-CSS-1572B6?style=flat-square&logo=css3&logoColor=white) ![HTML](https://img.shields.io/badge/-HTML-E34F26?style=flat-square&logo=html5&logoColor=white) ![C](https://img.shields.io/badge/-C-A8B9CC?style=flat-square&logo=c&logoColor=black)<br>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/projects-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/projects-light.svg" />
+    <img alt="Featured Projects — TatvaX Platform and SCAI Desktop Assistant" src="./assets/projects-dark.svg" width="100%" />
+  </picture>
+</div>
 
-*AI/ML & Data Science:* `NLTK`, `SUMY`, `NLP`, ![Pandas](https://img.shields.io/badge/-Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/-NumPy-013243?style=flat-square&logo=numpy&logoColor=white), `Data Analysis`<br>
+<p align="center">
+  <a href="https://tatvax.vercel.app"><img src="https://img.shields.io/badge/TATVAX-LIVE%20PREVIEW%20↗-38bdf8?style=flat-square&labelColor=0b0c10" alt="TatvaX Live Preview" /></a>
+  <a href="https://github.com/pingakshgaur/TatvaX-Platform"><img src="https://img.shields.io/badge/TATVAX-REPO-fafafa?style=flat-square&logo=github&logoColor=white&labelColor=131318" alt="TatvaX Repository" /></a>
+  <a href="https://pingakshgaur.vercel.app/work/tatvax"><img src="https://img.shields.io/badge/TATVAX-ARCHITECTURE-8a8a93?style=flat-square&labelColor=0b0c10" alt="TatvaX Case Study" /></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/pingakshgaur/Desktop-Assistant-SCAI"><img src="https://img.shields.io/badge/SCAI-REPO-fafafa?style=flat-square&logo=github&logoColor=white&labelColor=131318" alt="SCAI Repository" /></a>
+  <a href="https://pingakshgaur.vercel.app/work/scai-assistant"><img src="https://img.shields.io/badge/SCAI-ARCHITECTURE-8a8a93?style=flat-square&labelColor=0b0c10" alt="SCAI Case Study" /></a>
+</p>
 
-*Tools & Platforms:* ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white) ![VS Code](https://img.shields.io/badge/-VS%20Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white) ![PyCharm](https://img.shields.io/badge/-PyCharm-21D789?style=flat-square&logo=pycharm&logoColor=black)
+<br />
 
----
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" />
+    <img alt="Capabilities, AI Lab and Live GitHub Code Telemetry" src="./assets/stack-dark.svg" width="100%" />
+  </picture>
+</div>
 
-## Projects I built after learning new stuff:
-###### _(Learned a lot while building these projects)_ ######
+<br />
 
-**[TatvaX-Platform](https://github.com/pingakshgaur/TatvaX-Platform)** - _**Advanced Level**_ <br>
-TatvaX is an offline-resilient, multilingual AI learning platform that helps students learn from their school's study notes in 16 Indian languages (via text, voice, or photos) while giving teachers and principals AI tools for lesson planning, assessments, and progress tracking.
-`Python`, `Flask`, `React`, `SQLite`, `AI APIs`, `Automated Testing`
-<br>
-### 🔗 [Preview Link](https://tatvax.vercel.app)
-<br><br>
-**[Desktop-Assistant-SCAI](https://github.com/pingakshgaur/Desktop-Assistant-SCAI)** - _**Beginner Level**_ <br>
-Voice activated chat-bot that performs a set of steps _(like Opening sites, Playing Music, Making Calls, Searching Information online and much more... * )_ on the User's Command. Helps automating your Desktop's Background tasks.
-<br> `Voice-Activated Productivity tool` | `Python Automation`, `pyTTSx3`, `TextToSpeech`
-
-> *depends if the code is pre-written for a specific task/command, else the command will be returned empty
-
-<!--- 🔗 [Demo](deployment-link)
-
-**[PDF Tools](repo-link)** - PDF Editing Suite  
-Web-based PDF manipulation | JavaScript, Flask  
-🔗 [Demo](deployment-link)
---->
-
----
-
-## A little about me... ##
-- i love dogs
-- prefer gaming in my free time
-- cinema & music are my only addictions :)
-
----
-
-> ### Open to collaborating Advanced/Team Projects, Unique Ideas, and Open-Source contributions! ###
+<div align="center">
+  <a href="https://pingakshgaur.vercel.app" target="_blank" rel="noopener noreferrer">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
+      <img alt="Hiring for AI, Product, or Software roles? Visit pingakshgaur.vercel.app" src="./assets/footer-dark.svg" width="100%" />
+    </picture>
+  </a>
+</div>
