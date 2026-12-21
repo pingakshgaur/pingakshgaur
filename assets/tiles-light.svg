@@ -50,24 +50,24 @@
   <text x="497" y="138" text-anchor="end" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="9" font-weight="600" fill="#0284c7">5 REPOS · 2★</text>
   <rect x="35" y="152" width="462" height="7" rx="3.5" fill="#e4e4e7" />
   <g clip-path="url(#tile-light-bar-clip)">
-    <rect x="35" y="152" width="179" height="7" fill="#3572A5" /><rect x="214" y="152" width="137" height="7" fill="#f1e05a" /><rect x="351" y="152" width="94" height="7" fill="#3178c6" /><rect x="445" y="152" width="52" height="7" fill="#663399" />
+    <rect x="35" y="152" width="182" height="7" fill="#3572A5" /><rect x="217" y="152" width="132" height="7" fill="#f1e05a" /><rect x="349" y="152" width="96" height="7" fill="#3178c6" /><rect x="445" y="152" width="52" height="7" fill="#663399" />
   </g>
   
       <circle cx="39" cy="179.5" r="3.4" fill="#3572A5" />
-      <text x="48" y="183" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="10" font-weight="600" fill="#111113">Python <tspan fill="#71717a">38.8%</tspan></text>
+      <text x="48" y="183" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="10" font-weight="600" fill="#111113">Python <tspan fill="#71717a">39.3%</tspan></text>
       <circle cx="157" cy="179.5" r="3.4" fill="#f1e05a" />
-      <text x="166" y="183" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="10" font-weight="600" fill="#111113">JS <tspan fill="#71717a">29.6%</tspan></text>
+      <text x="166" y="183" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="10" font-weight="600" fill="#111113">JS <tspan fill="#71717a">28.6%</tspan></text>
       <circle cx="275" cy="179.5" r="3.4" fill="#3178c6" />
-      <text x="284" y="183" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="10" font-weight="600" fill="#111113">TS <tspan fill="#71717a">20.4%</tspan></text>
+      <text x="284" y="183" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="10" font-weight="600" fill="#111113">TS <tspan fill="#71717a">20.7%</tspan></text>
       <circle cx="393" cy="179.5" r="3.4" fill="#663399" />
-      <text x="402" y="183" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="10" font-weight="600" fill="#111113">CSS <tspan fill="#71717a">11.1%</tspan></text>
+      <text x="402" y="183" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="10" font-weight="600" fill="#111113">CSS <tspan fill="#71717a">11.3%</tspan></text>
 
   <!-- Row 2 Right: 3 Live Activity Stats -->
   <rect x="529" y="116" width="354" height="82" rx="12" fill="#ffffff" stroke="#e4e4e7" stroke-width="1" />
   
       
       <text x="545" y="138" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="8.5" font-weight="600" letter-spacing="0.9" fill="#71717a">COMMITS · 1Y</text>
-      <text x="545" y="167" font-family="'Syne', 'Segoe UI', system-ui, sans-serif" font-size="22" font-weight="800" fill="#111113">70</text>
+      <text x="545" y="167" font-family="'Syne', 'Segoe UI', system-ui, sans-serif" font-size="22" font-weight="800" fill="#111113">71</text>
       <text x="545" y="184" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="8.5" font-weight="600" fill="#52525b">LAST 365D</text>
       <line x1="647" y1="130" x2="647" y2="186" stroke="#e4e4e7" stroke-width="1" />
       <text x="663" y="138" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="8.5" font-weight="600" letter-spacing="0.9" fill="#71717a">PEAK DAY</text>
