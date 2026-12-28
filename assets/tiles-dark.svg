@@ -47,7 +47,7 @@
   <!-- Row 2 Left: Live Language Breakdown -->
   <rect x="17" y="116" width="498" height="82" rx="12" fill="#111114" stroke="#232329" stroke-width="1" />
   <text x="35" y="138" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="9" font-weight="600" letter-spacing="1.1" fill="#71717a">LANGUAGES · PUBLIC REPOS</text>
-  <text x="497" y="138" text-anchor="end" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="9" font-weight="600" fill="#22d3ee">6 REPOS · 2★</text>
+  <text x="497" y="138" text-anchor="end" font-family="'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace" font-size="9" font-weight="600" fill="#22d3ee">6 REPOS · 3★</text>
   <rect x="35" y="152" width="462" height="7" rx="3.5" fill="#1c1c22" />
   <g clip-path="url(#tile-dark-bar-clip)">
     <rect x="35" y="152" width="182" height="7" fill="#3572A5" /><rect x="217" y="152" width="119" height="7" fill="#f1e05a" /><rect x="336" y="152" width="106" height="7" fill="#3178c6" /><rect x="442" y="152" width="55" height="7" fill="#663399" />
